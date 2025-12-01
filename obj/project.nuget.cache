@@ -1,0 +1,232 @@
+{
+  "version": 2,
+  "dgSpecHash": "eDA2LuOsDFc=",
+  "success": true,
+  "projectFilePath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+  "expectedPackageFiles": [
+    "/Users/lennart/.nuget/packages/jquery/1.6.4/jquery.1.6.4.nupkg.sha512",
+    "/Users/lennart/.nuget/packages/microsoft.aspnet.signalr/2.4.3/microsoft.aspnet.signalr.2.4.3.nupkg.sha512",
+    "/Users/lennart/.nuget/packages/microsoft.aspnet.signalr.core/2.4.3/microsoft.aspnet.signalr.core.2.4.3.nupkg.sha512",
+    "/Users/lennart/.nuget/packages/microsoft.aspnet.signalr.js/2.4.3/microsoft.aspnet.signalr.js.2.4.3.nupkg.sha512",
+    "/Users/lennart/.nuget/packages/microsoft.aspnet.signalr.systemweb/2.4.3/microsoft.aspnet.signalr.systemweb.2.4.3.nupkg.sha512",
+    "/Users/lennart/.nuget/packages/microsoft.aspnetcore.signalr.common/10.0.0/microsoft.aspnetcore.signalr.common.10.0.0.nupkg.sha512",
+    "/Users/lennart/.nuget/packages/microsoft.owin/2.1.0/microsoft.owin.2.1.0.nupkg.sha512",
+    "/Users/lennart/.nuget/packages/microsoft.owin.host.systemweb/2.1.0/microsoft.owin.host.systemweb.2.1.0.nupkg.sha512",
+    "/Users/lennart/.nuget/packages/microsoft.owin.security/2.1.0/microsoft.owin.security.2.1.0.nupkg.sha512",
+    "/Users/lennart/.nuget/packages/microsoft.win32.systemevents/6.0.0/microsoft.win32.systemevents.6.0.0.nupkg.sha512",
+    "/Users/lennart/.nuget/packages/newtonsoft.json/6.0.4/newtonsoft.json.6.0.4.nupkg.sha512",
+    "/Users/lennart/.nuget/packages/owin/1.0.0/owin.1.0.0.nupkg.sha512",
+    "/Users/lennart/.nuget/packages/qrcoder/1.7.0/qrcoder.1.7.0.nupkg.sha512",
+    "/Users/lennart/.nuget/packages/qrcoder-imagesharp/0.10.0/qrcoder-imagesharp.0.10.0.nupkg.sha512",
+    "/Users/lennart/.nuget/packages/sixlabors.fonts/2.1.3/sixlabors.fonts.2.1.3.nupkg.sha512",
+    "/Users/lennart/.nuget/packages/sixlabors.imagesharp/3.1.12/sixlabors.imagesharp.3.1.12.nupkg.sha512",
+    "/Users/lennart/.nuget/packages/sixlabors.imagesharp.drawing/2.1.7/sixlabors.imagesharp.drawing.2.1.7.nupkg.sha512",
+    "/Users/lennart/.nuget/packages/system.drawing.common/6.0.0/system.drawing.common.6.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.AspNetCore.SignalR.Common wird nicht gekürzt. Erwägen Sie, dieses Paket aus Ihren Abhängigkeiten zu entfernen, da es wahrscheinlich nicht erforderlich ist.",
+      "projectPath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "libraryId": "Microsoft.AspNetCore.SignalR.Common",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Das Paket \"jQuery\" 1.6.4 weist eine bekannte Moderat Schweregrad-Sicherheitsanfälligkeit auf, https://github.com/advisories/GHSA-2pqj-h3vj-pqgw.",
+      "projectPath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "libraryId": "jQuery",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Das Paket \"jQuery\" 1.6.4 weist eine bekannte Moderat Schweregrad-Sicherheitsanfälligkeit auf, https://github.com/advisories/GHSA-6c3j-c64m-qhgq.",
+      "projectPath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "libraryId": "jQuery",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Das Paket \"jQuery\" 1.6.4 weist eine bekannte Moderat Schweregrad-Sicherheitsanfälligkeit auf, https://github.com/advisories/GHSA-gxr4-xjj5-5px2.",
+      "projectPath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "libraryId": "jQuery",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Das Paket \"jQuery\" 1.6.4 weist eine bekannte Moderat Schweregrad-Sicherheitsanfälligkeit auf, https://github.com/advisories/GHSA-jpcq-cgw6-v4j6.",
+      "projectPath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "libraryId": "jQuery",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Das Paket \"jQuery\" 1.6.4 weist eine bekannte Moderat Schweregrad-Sicherheitsanfälligkeit auf, https://github.com/advisories/GHSA-q4m3-2j7h-f7xw.",
+      "projectPath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "libraryId": "jQuery",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Das Paket \"jQuery\" 1.6.4 weist eine bekannte Moderat Schweregrad-Sicherheitsanfälligkeit auf, https://github.com/advisories/GHSA-rmxg-73gg-4p98.",
+      "projectPath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "libraryId": "jQuery",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Das Paket \"Microsoft.Owin\" 2.1.0 weist eine bekannte hoch Schweregrad-Sicherheitsanfälligkeit auf, https://github.com/advisories/GHSA-3rq8-h3gj-r5c6.",
+      "projectPath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "libraryId": "Microsoft.Owin",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Das Paket \"Microsoft.Owin\" 2.1.0 weist eine bekannte hoch Schweregrad-Sicherheitsanfälligkeit auf, https://github.com/advisories/GHSA-hxrm-9w7p-39cc.",
+      "projectPath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "libraryId": "Microsoft.Owin",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Das Paket \"Newtonsoft.Json\" 6.0.4 weist eine bekannte hoch Schweregrad-Sicherheitsanfälligkeit auf, https://github.com/advisories/GHSA-5crp-9r3c-p9vr.",
+      "projectPath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "libraryId": "Newtonsoft.Json",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Das Paket \"Microsoft.AspNet.SignalR.Core 2.4.3\" wurde nicht mit dem Projektzielframework \"net10.0\", sondern mit \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" wiederhergestellt. Dieses Paket ist mit Ihrem Projekt möglicherweise nicht vollständig kompatibel.",
+      "projectPath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "libraryId": "Microsoft.AspNet.SignalR.Core",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Das Paket \"Microsoft.AspNet.SignalR.SystemWeb 2.4.3\" wurde nicht mit dem Projektzielframework \"net10.0\", sondern mit \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" wiederhergestellt. Dieses Paket ist mit Ihrem Projekt möglicherweise nicht vollständig kompatibel.",
+      "projectPath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "libraryId": "Microsoft.AspNet.SignalR.SystemWeb",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Das Paket \"Microsoft.Owin 2.1.0\" wurde nicht mit dem Projektzielframework \"net10.0\", sondern mit \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" wiederhergestellt. Dieses Paket ist mit Ihrem Projekt möglicherweise nicht vollständig kompatibel.",
+      "projectPath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "libraryId": "Microsoft.Owin",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Das Paket \"Microsoft.Owin.Host.SystemWeb 2.1.0\" wurde nicht mit dem Projektzielframework \"net10.0\", sondern mit \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" wiederhergestellt. Dieses Paket ist mit Ihrem Projekt möglicherweise nicht vollständig kompatibel.",
+      "projectPath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "libraryId": "Microsoft.Owin.Host.SystemWeb",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Das Paket \"Microsoft.Owin.Security 2.1.0\" wurde nicht mit dem Projektzielframework \"net10.0\", sondern mit \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" wiederhergestellt. Dieses Paket ist mit Ihrem Projekt möglicherweise nicht vollständig kompatibel.",
+      "projectPath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "libraryId": "Microsoft.Owin.Security",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Das Paket \"Newtonsoft.Json 6.0.4\" wurde nicht mit dem Projektzielframework \"net10.0\", sondern mit \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" wiederhergestellt. Dieses Paket ist mit Ihrem Projekt möglicherweise nicht vollständig kompatibel.",
+      "projectPath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "libraryId": "Newtonsoft.Json",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Das Paket \"Owin 1.0.0\" wurde nicht mit dem Projektzielframework \"net10.0\", sondern mit \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" wiederhergestellt. Dieses Paket ist mit Ihrem Projekt möglicherweise nicht vollständig kompatibel.",
+      "projectPath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/lennart/Downloads/MonitorQuizLib/MonitorQuizLib.csproj",
+      "libraryId": "Owin",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

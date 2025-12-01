@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Quiz Client</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/7.0.5/signalr.min.js"></script>
+</head>
+<body style="font-family:sans-serif">
+
+    <h1>Quiz Client</h1>
+    <p>Status: <span id="status">Verbinde...</span></p>
+
+    <div>
+        <input id="msg" placeholder="Nachricht an Server" style="padding:6px">
+        <button onclick="sendMessage()">Senden</button>
+    </div>
+
+    <script>
+        const conn = new signalR.HubConnectionBuilder()
+            .withUrl('/quizHub')
+            .withAutomaticReconnect()
+            .build();
+
+        conn.on("ReceiveMessage", msg => {
+            alert("Server: " + msg);
+        });
+
+        conn.start().then(() => {
+            document.getElementById("status").innerText = "Verbunden";
+        });
+
+        function sendMessage() {
+            const text = document.getElementById("msg").value;
+            conn.invoke("SendToAll", text);
+        }
+    </script>
+
+</body>
+</html>
